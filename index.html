@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>GR Gopi & Rishitha · Wedding Invitation</title>
+<title>RG Rishitha & Gopi · Wedding Invitation</title>
  <link rel="icon" type="image/png" href="couple.jpeg">
 <meta name="description" content="You are invited. Tap to open the invitation.">
 <meta property="og:title" content="Gopi & Rishitha · Wedding Invitation">
@@ -357,7 +357,7 @@ const $ = (s) => document.querySelector(s);
 const D = DATA;
 const ini = (n) => (n || "").trim().charAt(0).toUpperCase();
 // document.title = `${D.groom.name} & ${D.bride.name}`;
-document.querySelectorAll("#monoText").forEach((t) => (t.textContent = `G·R`));
+document.querySelectorAll("#monoText").forEach((t) => (t.textContent = `R.G`));
 $("#coverTitle").textContent = D.coverTitle || "Shubh Vivaah";
 if (D.heroPhoto) { const im = new Image(); im.onload = () => ($("#heroPh").style.backgroundImage = `url("${D.heroPhoto}")`); im.src = D.heroPhoto; }
 $("#invline").textContent = D.inviteLine;
@@ -438,8 +438,8 @@ document.querySelectorAll(".reveal,.map").forEach((el) => io.observe(el));
 // typing names
 function type(el, text, ms, done) { let i = 0; el.innerHTML = '<span></span><span class="cur"></span>'; const sp = el.firstChild; const t = setInterval(() => { sp.textContent = text.slice(0, ++i); if (i >= text.length) { clearInterval(t); el.lastChild.remove(); done && done(); } }, ms); }
 function hero() {
-  type($("#n1"), D.groom.name, 110, () => { $("#p1").textContent = D.groom.parents; $("#p1").classList.add("in");
-    setTimeout(() => type($("#n2"), D.bride.name, 110, () => { $("#p2").textContent = D.bride.parents; $("#p2").classList.add("in"); $("#invline").classList.add("in"); }), 300); });
+  type($("#n1"), D.bride.name, 110, () => { $("#p1").textContent = D.bride.parents; $("#p1").classList.add("in");
+    setTimeout(() => type($("#n2"), D.groom.name, 110, () => { $("#p2").textContent = D.groom.parents; $("#p2").classList.add("in"); $("#invline").classList.add("in"); }), 300); });
 }
 // cover
 let opened = false;
